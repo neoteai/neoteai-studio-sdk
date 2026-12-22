@@ -2,14 +2,14 @@
 
 当前公开发布包的**模型解算**适用于 **Linux x64 + RTX 50**。
 
-安装包在 Release [`ai_lab`](https://github.com/neoteai/neoteai-studio-sdk/releases/tag/ai_lab) 中下载。安装、配置和运行步骤见本仓库的 `使用说明.md`。
+本仓库包含可视化上位机和 SDK。安装、配置和运行步骤见 `使用说明.md`。
 
 ## 内容
 
 - `neoteai-studio-1.1.0.0-x64-linux.AppImage`：上位机，赋予执行权限后直接运行
 - `neoteai-studio_1.1.0.0_amd64.deb`：上位机安装包，`sudo dpkg -i` 后运行 `neoteai-studio`
 - `tactile-signal-sensor-sdk-1.1.0.0-x64-linux.zip`：SDK，解压到 `~/tactile-signal-sensor-sdk/`
-- `shear.onnx`、`fz.onnx`：其它 GPU 或平台重建 engine 时使用
+- `onnx/shear.onnx`、`onnx/fz.onnx`：其它 GPU 或平台重建 engine 时使用
 - `使用说明.md`：完整使用说明
 - `交付说明.md`：适用范围
 
